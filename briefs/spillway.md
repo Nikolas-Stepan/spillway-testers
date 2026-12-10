@@ -27,6 +27,9 @@ On iPhone and iPad (PLATFORM=ios) these also hold (not bugs):
 - An iPhone app cannot send a text message by itself, so there is no direct SMS
   setting. Widgets and the share sheet cannot be reached with your tools: skip them.
 - Settings are behind the gear button at the top of the Desk.
+- To flip a switch in Settings, tap the switch itself at the right edge of its row, then take a
+  screenshot: tapping the label does nothing on iOS.
+- The Desk shows today's slips. When nothing is due today it lists the next few under "Coming up".
 
 ## Tools (only these)
 Android
